@@ -54,7 +54,9 @@ public class ShootingSystem : MonoBehaviour
         if (Supershot)
         {
             SuperShots--;
-            Ray.GetComponent<RayColor>().SetAlpha(1); //i am too lazy and feeling silly
+            GameObject ProjectileObject = Instantiate(Ray, SpawnPoint.position, SpawnPoint.rotation);
+            //ProjectileObject.GetComponentInChildren<RayColor>().SetAlpha(1); //i am too lazy and feeling silly
+            Destroy(ProjectileObject, 2f);
             CinemachineImpulseSource.GenerateImpulse(SuperShotShake);
             Debug.Log($"{name} shot Ray from X: {transform.position.x} Y: {transform.position.y} Z: {transform.position.z}");
         } 

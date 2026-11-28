@@ -291,7 +291,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &7268262485920484860
 Transform:
   m_ObjectHideFlags: 0
@@ -327,6 +327,7 @@ MonoBehaviour:
   EnemyDamage: 10
   ProjectileDamage: 20
   RayDamage: 100
+  DamageShake: 1
   EnemyDestroyTime: 0.5
   HealthBar: {fileID: 9141091792875268973}
   DamageBar: {fileID: 7130107898133830384}
@@ -347,9 +348,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShootingSystem
   ProjectileSpeed: 20
   ShootingDelay: 2
-  DestroyTime: 10
   SuperShots: 0
   AnimationTime: 15
+  DestroyTime: 10
+  SuperShotShake: 3
   Projectile: {fileID: 2318336674569544567, guid: 936dd5d0196aa4d4cacee99e20e52265, type: 3}
   Ray: {fileID: 0}
   SpawnPoint: {fileID: 3220825949647974426}
@@ -368,7 +370,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f349c16aa119ea941917a1c252094ee9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlyerAI
-  DetectionRange: 10
+  DetectionRange: 30
   Target: {fileID: 0}
 --- !u!114 &3006322683856505787
 MonoBehaviour:

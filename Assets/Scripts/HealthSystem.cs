@@ -80,13 +80,15 @@ public class HealthSystem : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Projectile"))
             Damage(ProjectileDamage);
-
+    }
+    void OnCollisionStay(Collision collision)
+    {
         if (IsPlayer && collision.gameObject.CompareTag("Enemy"))
             Damage(EnemyDamage);
     }
-    private void OnTriggerStay(Collider other)
+    void OnTriggerEnter(Collider other)
     {
-        if (!IsPlayer && other.CompareTag("Ray") && other.GetComponent<RayColor>().GetAlpha() > 0.5)
+        if (!IsPlayer && other.CompareTag("Ray") && other.GetComponentInChildren<RayColor>().GetAlpha() > 0.5)
             Damage(RayDamage);
     }
 }

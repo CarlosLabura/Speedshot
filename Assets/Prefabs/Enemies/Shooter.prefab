@@ -126,7 +126,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   Type: 1
   State: 0
-  DetectionRange: 20
+  DetectionRange: 15
   LoseRange: 30
   Target: {fileID: 0}
   ModelAnimator: {fileID: 1679723921088798714}
@@ -147,6 +147,7 @@ MonoBehaviour:
   EnemyDamage: 10
   ProjectileDamage: 20
   RayDamage: 100
+  DamageShake: 1
   EnemyDestroyTime: 7
   HealthBar: {fileID: 772135076977439937}
   DamageBar: {fileID: 1779670293703661085}
@@ -167,9 +168,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShootingSystem
   ProjectileSpeed: 10
   ShootingDelay: 1.5
-  DestroyTime: 10
   SuperShots: 0
   AnimationTime: 15
+  DestroyTime: 10
+  SuperShotShake: 3
   Projectile: {fileID: 2318336674569544567, guid: 936dd5d0196aa4d4cacee99e20e52265, type: 3}
   Ray: {fileID: 0}
   SpawnPoint: {fileID: 1220382193021287169}

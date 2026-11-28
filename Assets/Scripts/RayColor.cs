@@ -14,10 +14,6 @@ public class RayColor : MonoBehaviour
         MeshRenderer = GetComponent<MeshRenderer>();
         Outline = GetComponent<Outline>();
     }
-    private void Start()
-    {
-        SetAlpha(0);
-    }
     public float GetAlpha()
     {
         return MeshRenderer.material.color.a;
