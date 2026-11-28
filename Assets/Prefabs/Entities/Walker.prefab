@@ -150,6 +150,8 @@ MonoBehaviour:
   HealthBar: {fileID: 772135076977439937}
   DamageBar: {fileID: 1779670293703661085}
   EnemyHealthCanvas: {fileID: 3801261649282003447}
+  DieParticles: {fileID: 7910451538800034321, guid: e86b187df7f0b3147999b6841b349fdf, type: 3}
+  DamageParticles: {fileID: 7606112000204971607, guid: 546224afac973474b89517f5463afa81, type: 3}
   Health: 0
   IsDead: 0
 --- !u!1 &1218181316162512352

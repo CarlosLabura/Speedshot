@@ -8196,6 +8196,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2238531032600658445, guid: b187bf9ea4ceb1e4682271fb19583022, type: 3}
+      propertyPath: m_Constraints
+      value: 14
+      objectReference: {fileID: 0}
     - target: {fileID: 5245245894168645496, guid: b187bf9ea4ceb1e4682271fb19583022, type: 3}
       propertyPath: m_Name
       value: Flyer
