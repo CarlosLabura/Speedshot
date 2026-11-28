@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 6445872002651740939}
   - component: {fileID: 6029408273944472922}
   m_Layer: 0
-  m_Name: Projectile Player
+  m_Name: Projectile
   m_TagString: Projectile
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -232,7 +232,7 @@ TrailRenderer:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.11735153
+        value: 0.17347336
         inSlope: 0
         outSlope: 0
         tangentMode: 0
