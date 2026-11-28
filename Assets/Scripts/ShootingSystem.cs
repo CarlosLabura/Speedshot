@@ -1,14 +1,18 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using Unity.Cinemachine;
 [RequireComponent(typeof(HealthSystem))]
 public class ShootingSystem : MonoBehaviour
 {
     [Header("Shooting Settings")]
     [Min(0.1f)] public float ProjectileSpeed = 15f;
     [Min(0f)] public float ShootingDelay = 0.3f;
-    [Min(0.1f)] public float DestroyTime = 3f;
     [ShowIf(typeof(HealthSystem), "IsPlayer")] [Min(0)] public int SuperShots = 0;
+    
+    [Header("Visual Settings")]
     [ShowIf(typeof(HealthSystem), "IsPlayer")] [Min(1f)] public float AnimationTime = 15f;
+    [Min(0.1f)] public float DestroyTime = 3f;
+    [ShowIf(typeof(HealthSystem), "IsPlayer")] [Min(1f)] public float SuperShotShake = 3f;
 
     [Header("Objects Needed")]
     public GameObject Projectile;
@@ -23,13 +27,16 @@ public class ShootingSystem : MonoBehaviour
     // Components Needed
     private HealthSystem HealthSystem;
     private StarterAssets.StarterAssetsInputs StarterAssetsInputs;
+    private CinemachineImpulseSource CinemachineImpulseSource;
 
     private void Awake()
     {
         HealthSystem = GetComponent<HealthSystem>();
 
-        if (HealthSystem.IsPlayer)
+        if (HealthSystem.IsPlayer) {
             StarterAssetsInputs = GetComponent<StarterAssets.StarterAssetsInputs>();
+            CinemachineImpulseSource = GetComponent<CinemachineImpulseSource>();
+        }
     }
     public void OnShoot(InputValue value)
     {
@@ -48,6 +55,7 @@ public class ShootingSystem : MonoBehaviour
         {
             SuperShots--;
             Ray.GetComponent<RayColor>().SetAlpha(1); //i am too lazy and feeling silly
+            CinemachineImpulseSource.GenerateImpulse(SuperShotShake);
             Debug.Log($"{name} shot Ray from X: {transform.position.x} Y: {transform.position.y} Z: {transform.position.z}");
         } 
         else 

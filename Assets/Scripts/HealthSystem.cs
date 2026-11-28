@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.UI;
+using Unity.Cinemachine;
 public class HealthSystem : MonoBehaviour
 {
     // Inspector Variables
@@ -10,6 +11,9 @@ public class HealthSystem : MonoBehaviour
     [ShowIf("IsPlayer")] [Min(0)] public int EnemyDamage = 10;
     [ShowIf("IsPlayer")] [Min(0)] public int ProjectileDamage = 20;
     [ShowIf("IsPlayer")] [Min(0)] public int RayDamage = 100;
+
+    [Header("Visual Configs")]
+    [ShowIf("IsPlayer")] [Min(1)] public float DamageShake = 1f;
     [ShowIf("IsPlayer", true)] [Min(0.1f)] public float EnemyDestroyTime = 3f;
 
     [Header("Objects Needed")]
@@ -29,15 +33,22 @@ public class HealthSystem : MonoBehaviour
 
     // Needed Components 
     private StarterAssets.StarterAssetsInputs StarterAssetsInputs;
+    private CinemachineImpulseSource CinemachineImpulseSource;
+
     private void Awake()
     {
-        if (IsPlayer)
+        if (IsPlayer) {
             StarterAssetsInputs = GetComponent<StarterAssets.StarterAssetsInputs>();
+            CinemachineImpulseSource = GetComponent<CinemachineImpulseSource>();
+        }
     }
     public void Damage(int amount)
     {
         Health -= amount;
         Debug.Log($"{name}: Damaged by: {amount}");
+
+        if (IsPlayer)
+            CinemachineImpulseSource.GenerateImpulse(DamageShake);
 
         if (Health <= 0 && !IsDead) {
             IsDead = true;

@@ -175,11 +175,11 @@ namespace StarterAssets
 
 			if (_canTimer > 0) {
 				targetSpeed = DrinkSpeed;
-				TargetFOV = 80f;
+				TargetFOV = 90f;
 			} else {
 				if (_input.sprint) {
 					targetSpeed = SprintSpeed;
-					TargetFOV = 75f;
+					TargetFOV = 80f;
 				} else {
 					targetSpeed = MoveSpeed;
 					TargetFOV = 70f;
