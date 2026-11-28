@@ -252,7 +252,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShootingSystem
   ProjectileSpeed: 15
   ShootingDelay: 0.3
-  SuperShots: 3
+  SuperShots: 0
   AnimationTime: 15
   DestroyTime: 3
   SuperShotShake: 3
