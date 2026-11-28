@@ -88,7 +88,9 @@ public class HealthSystem : MonoBehaviour
     }
     void OnTriggerEnter(Collider other)
     {
-        if (!IsPlayer && other.CompareTag("Ray") && other.GetComponentInChildren<RayColor>().GetAlpha() > 0.5)
+        if (!IsPlayer && other.CompareTag("Ray") && other.GetComponentInChildren<RayColor>().GetAlpha() > 0.5) {
+            Debug.Log($"{name} damaged by Ray at X: {transform.position.x} Y: {transform.position.y} Z: {transform.position.z}");
             Damage(RayDamage);
+        }
     }
 }
