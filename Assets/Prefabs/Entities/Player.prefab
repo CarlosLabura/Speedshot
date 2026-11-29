@@ -228,7 +228,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   IsPlayer: 1
   MaxHealth: 100
-  EnemyDamage: 10
+  EnemyDamage: 1
   ProjectileDamage: 20
   RayDamage: 100
   DamageShake: 1
