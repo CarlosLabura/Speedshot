@@ -653,6 +653,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ebe81db92cb3f54eabbfcc01913e1eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StartAnimation
+  AnimationSpeed: 7.5
   StartText: {fileID: 1461954094}
   BlackScreen: {fileID: 148252918}
   Images:
@@ -672,7 +673,7 @@ MonoBehaviour:
     PositionAnimated: 1
     RotationAnimated: 1
     ColorAnimated: 1
-  AnimationSpeed: 7.5
+  Started: 0
 --- !u!114 &631374521
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -723,6 +724,8 @@ MonoBehaviour:
   MenuPrefab: {fileID: 8266889041273533823, guid: 5c54913a675ce1a4e8ea2b13b0ed809e, type: 3}
   MenuContainer: {fileID: 631374519}
   BlackScreen: {fileID: 148252918}
+  Selected: 
+  Loaded: 0
 --- !u!1 &976493481
 GameObject:
   m_ObjectHideFlags: 0
