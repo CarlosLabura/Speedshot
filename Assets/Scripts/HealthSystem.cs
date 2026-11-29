@@ -23,7 +23,6 @@ public class HealthSystem : MonoBehaviour
 
     [Header("Particles Needed")]
     [ShowIf("IsPlayer", true)] public GameObject DieParticles;
-    [ShowIf("IsPlayer", true)] public GameObject DamageParticles;
 
     [Header("Script Data")]
     [ReadOnly] public int Health = 0;
@@ -53,10 +52,6 @@ public class HealthSystem : MonoBehaviour
 
         if (IsPlayer)
             CinemachineImpulseSource.GenerateImpulse(DamageShake);
-        else {
-            GameObject DamageParticle = Instantiate(DamageParticles, transform.position, Quaternion.identity);
-            Destroy(DamageParticle, 5f);
-        }
 
         if (Health <= 0 && !IsDead) {
             IsDead = true;

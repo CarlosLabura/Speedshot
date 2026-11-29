@@ -155,6 +155,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b182f027402194b438ed808249d303fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
+  DamageParticles: {fileID: 7606112000204971607, guid: 546224afac973474b89517f5463afa81, type: 3}
 --- !u!114 &6445872002651740939
 MonoBehaviour:
   m_ObjectHideFlags: 0

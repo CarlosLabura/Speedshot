@@ -136,7 +136,7 @@ namespace StarterAssets
 
 		public void CanCollected(float Time)
 		{
-			_canTimer = Time;
+			_canTimer += Time;
 		}
 
 		private void GroundedCheck()

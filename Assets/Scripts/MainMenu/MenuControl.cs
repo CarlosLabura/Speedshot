@@ -81,6 +81,7 @@ public class MenuControl : MonoBehaviour
 
         if (!Loaded)
         {
+            AudioManager.Instance.FadeOut();
             BlackScreen.color = Color.Lerp(BlackScreen.color, Color.black, Time.deltaTime * TransitionSpeed);
             if (BlackScreen.color.a >= 0.99){
                 Loaded = true;

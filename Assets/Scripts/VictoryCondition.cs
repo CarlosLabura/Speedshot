@@ -76,8 +76,12 @@ public class VictoryCondition : MonoBehaviour
     {
         GameOver.SetText("");
         State = GameState.Active;
+
         StarterAssetsInputs.MovementLocked = false;
         StarterAssetsInputs.JumpInput(true);
+
+        AudioManager.Instance.StartSong();
+
         Debug.Log("Counting finished");
     }
     private void PlayerWin()
@@ -97,6 +101,8 @@ public class VictoryCondition : MonoBehaviour
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 
+        AudioManager.Instance.FadeOut();
+
         Black.SetActive(false);
         Buttons.SetActive(true);
 
@@ -114,6 +120,8 @@ public class VictoryCondition : MonoBehaviour
 
         Black.SetActive(false);
         Buttons.SetActive(true);
+
+        AudioManager.Instance.FadeOut();
 
         // Movement is already locked in HealthSystem.cs
         Time.timeScale = 0f;

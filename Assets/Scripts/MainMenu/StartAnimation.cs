@@ -41,6 +41,7 @@ public class StartAnimation : MonoBehaviour
             StartText.color = new Color(1,1,1,0);
             BlackScreen.color = Color.white;
             Debug.Log("Started Menu");
+            AudioManager.Instance.StartSong();
         }
     }
     private void Start()
