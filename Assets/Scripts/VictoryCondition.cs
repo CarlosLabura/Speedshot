@@ -12,6 +12,8 @@ public class VictoryCondition : MonoBehaviour
     public TextMeshProUGUI Timer;
     public TextMeshProUGUI Counter;
     public TextMeshProUGUI GameOver;
+    public GameObject Buttons;
+    public GameObject Black;
 
     [Header("Script Data")]
     [ReadOnly] public int EnemiesLeft = 0;
@@ -46,6 +48,12 @@ public class VictoryCondition : MonoBehaviour
         Time.timeScale = 1f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
+    public void MainMenu()
+    {
+        Debug.Log("Returning to Main Menu");
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Scenes/MainMenu");
+    }
     private void StartCount()
     {
         State = GameState.Counting;
@@ -69,6 +77,7 @@ public class VictoryCondition : MonoBehaviour
         GameOver.SetText("");
         State = GameState.Active;
         StarterAssetsInputs.MovementLocked = false;
+        StarterAssetsInputs.JumpInput(true);
         Debug.Log("Counting finished");
     }
     private void PlayerWin()
@@ -80,8 +89,17 @@ public class VictoryCondition : MonoBehaviour
 
         State = GameState.Victory;
         GameOver.SetText("Victory!");
+
         StarterAssetsInputs.Locked = true;
         StarterAssetsInputs.LookInput(new Vector2(0,0));
+
+        StarterAssetsInputs.cursorLocked = false;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
+        Black.SetActive(false);
+        Buttons.SetActive(true);
+
         Time.timeScale = 0.5f;
         Debug.Log("Player Won");
     }
@@ -89,6 +107,14 @@ public class VictoryCondition : MonoBehaviour
     {
         State = GameState.GameOver;
         GameOver.SetText("Game Over");
+
+        StarterAssetsInputs.cursorLocked = false;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
+        Black.SetActive(false);
+        Buttons.SetActive(true);
+
         // Movement is already locked in HealthSystem.cs
         Time.timeScale = 0f;
     }

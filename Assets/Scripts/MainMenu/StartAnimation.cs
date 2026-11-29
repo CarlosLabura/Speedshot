@@ -21,7 +21,7 @@ public class StartAnimation : MonoBehaviour
 
     //Internal Variables
     public static StartAnimation Instance;
-    [HideInInspector] public bool Started = false;
+    [ReadOnly] public bool Started = false;
     
     private void Awake()
     {

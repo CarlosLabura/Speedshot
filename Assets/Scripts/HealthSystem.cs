@@ -23,7 +23,7 @@ public class HealthSystem : MonoBehaviour
 
     [Header("Particles Needed")]
     [ShowIf("IsPlayer", true)] public GameObject DieParticles;
-    public GameObject DamageParticles;
+    [ShowIf("IsPlayer", true)] public GameObject DamageParticles;
 
     [Header("Script Data")]
     [ReadOnly] public int Health = 0;
