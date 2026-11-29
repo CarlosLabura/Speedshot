@@ -49,7 +49,7 @@ public class VictoryCondition : MonoBehaviour
     private void StartCount()
     {
         State = GameState.Counting;
-        StarterAssetsInputs.Locked = true;
+        StarterAssetsInputs.MovementLocked = true;
         Debug.Log("Starting Count");
         StartCoroutine(Count());
     }
@@ -68,7 +68,7 @@ public class VictoryCondition : MonoBehaviour
     {
         GameOver.SetText("");
         State = GameState.Active;
-        StarterAssetsInputs.Locked = false;
+        StarterAssetsInputs.MovementLocked = false;
         Debug.Log("Counting finished");
     }
     private void PlayerWin()

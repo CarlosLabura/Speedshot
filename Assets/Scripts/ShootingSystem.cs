@@ -40,7 +40,7 @@ public class ShootingSystem : MonoBehaviour
     }
     public void OnShoot(InputValue value)
     {
-        if (StarterAssetsInputs.Locked)
+        if (StarterAssetsInputs.Locked || StarterAssetsInputs.MovementLocked)
             return;
 
         Shoot(SuperShots != 0);

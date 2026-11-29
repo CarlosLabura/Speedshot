@@ -13,6 +13,7 @@ namespace StarterAssets
 		public bool jump;
 		public bool sprint;
 		public bool Locked = false;
+		public bool MovementLocked = false;
 
 		[Header("Movement Settings")]
 		public bool analogMovement;
@@ -24,7 +25,7 @@ namespace StarterAssets
 #if ENABLE_INPUT_SYSTEM
 		public void OnMove(InputValue value)
 		{
-			if (Locked)
+			if (Locked || MovementLocked)
 				return;
 
 			MoveInput(value.Get<Vector2>());
@@ -41,14 +42,14 @@ namespace StarterAssets
 		}
 		public void OnJump(InputValue value)
 		{
-			if (Locked)
+			if (Locked || MovementLocked)
 				return;
 
 			JumpInput(value.isPressed);
 		}
 		public void OnSprint(InputValue value)
 		{
-			if (Locked)
+			if (Locked || MovementLocked)
 				return;
 				
 			SprintInput(value.isPressed);

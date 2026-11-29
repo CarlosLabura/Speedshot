@@ -211,6 +211,7 @@ MonoBehaviour:
   jump: 0
   sprint: 0
   Locked: 0
+  MovementLocked: 0
   analogMovement: 0
   cursorLocked: 1
   cursorInputForLook: 1
@@ -648,7 +649,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f2cb86a6722813b4a9db55570b964da2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BlackTransition
-  TransitionTime: 5
+  TransitionTime: 1
 --- !u!1 &5060313830107359622
 GameObject:
   m_ObjectHideFlags: 0
