@@ -1,10 +1,11 @@
-# Primera Persona 3D
-Es un projecto de prueba que busca investigar los diferentes aspectos de Unity Engine en entornos 3D con el uso de Stater Assets
+# Speedshot
+Speeshot is a fast-paced shooter centered on speed and self-improvement. Complete levels by eliminating all enemies as quickly as you can, and strive to surpass your own personal best.
 
-### Este Projecto contiene
-- Movimiento en primera persona (De Starter Assets)
-- Enemigos con Pathfinding a partir de NavMesh
-- Projectiles disparables
-- Sistema de vida global
-- Mapa unico
-- Condiciones de victoria y game over
+(This project is currently just a prototype, gameplay is subject to change)
+
+### This project contains
+- Full FPS movement
+- 3 Levels
+- 2 Weapons
+- 3 Enemies
+- 4 Power-Ups
