@@ -53,8 +53,10 @@ public class HealthSystem : MonoBehaviour
 
         if (IsPlayer)
             CinemachineImpulseSource.GenerateImpulse(DamageShake);
-        else
-            Instantiate(DamageParticles, transform.position, Quaternion.identity);
+        else {
+            GameObject DamageParticle = Instantiate(DamageParticles, transform.position, Quaternion.identity);
+            Destroy(DamageParticle, 5f);
+        }
 
         if (Health <= 0 && !IsDead) {
             IsDead = true;
@@ -63,7 +65,8 @@ public class HealthSystem : MonoBehaviour
                 StarterAssetsInputs.Locked = true;
                 // Locked / Not destoyed to keep the scripts running
             } else {
-                Instantiate(DieParticles, transform.position, Quaternion.identity);
+                GameObject DeadParticle = Instantiate(DieParticles, transform.position, Quaternion.identity);
+                Destroy(DeadParticle, 5f);
                 OnEnemyDeath?.Invoke();
                 OnAnyEnemyDeath?.Invoke();
                 Destroy(gameObject, EnemyDestroyTime);
