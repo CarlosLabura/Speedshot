@@ -9,6 +9,7 @@ TagManager:
   - Item
   - Ray
   - Projectile
+  - Deadzone
   layers:
   - Default
   - TransparentFX

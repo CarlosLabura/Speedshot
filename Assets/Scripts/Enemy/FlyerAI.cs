@@ -17,7 +17,7 @@ public class FlyerAI : MonoBehaviour
     }
     private void Update()
     {
-        if (HealthSystem.IsDead || Target == null)
+        if (HealthSystem.IsDead || Target == null || VictoryCondition.Instance.State != GameState.Active)
             return;
 
         if (Vector3.Distance(transform.position, Target.position) <= DetectionRange)

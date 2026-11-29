@@ -48,6 +48,9 @@ public class EnemyAI : MonoBehaviour
     }
     private void Update()
     {
+        if (VictoryCondition.Instance.State != GameState.Active)
+            return;
+        
         if (HealthSystem.IsDead)
             NavMeshAgent.speed = 0;
 

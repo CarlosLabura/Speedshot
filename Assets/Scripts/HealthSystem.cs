@@ -85,6 +85,8 @@ public class HealthSystem : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Projectile"))
             Damage(ProjectileDamage);
+        else if (collision.gameObject.CompareTag("Deadzone"))
+            Damage(MaxHealth);
     }
     void OnCollisionStay(Collision collision)
     {
@@ -97,5 +99,7 @@ public class HealthSystem : MonoBehaviour
             Debug.Log($"{name} damaged by Ray at X: {transform.position.x} Y: {transform.position.y} Z: {transform.position.z}");
             Damage(RayDamage);
         }
+        if (other.CompareTag("Deadzone"))
+            Damage(MaxHealth);
     }
 }
