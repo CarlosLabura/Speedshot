@@ -1,6 +1,6 @@
 using System;
 using UnityEngine;
-public enum ItemType {SpeedCan, SuperShot}
+public enum ItemType {SpeedCan, SuperShot, TurboMag, LightCharge}
 public class ItemsBehaviour : MonoBehaviour
 {
     [Header("Item Data")]
