@@ -1,14 +1,7 @@
 fileFormatVersion: 2
-guid: 707acc8dffb72b144bb1ffbe1c965f3d
+guid: 0cede7fab76b3844e964d37839fd3c77
 DefaultImporter:
   externalObjects: {}
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 196526
-  packageName: First Person + Third Person | Character Controllers
-  packageVersion: 2.0.1
-  assetPath: Assets/Starter Assets/Sample/FirstPersonController/Playground.unity
-  uploadId: 998422

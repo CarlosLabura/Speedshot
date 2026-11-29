@@ -1,15 +1,8 @@
 fileFormatVersion: 2
-guid: 027dc98253d80d849acc2271be9bffaf
+guid: 254506fb7b1d210458ca73acfb63e212
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 4890085278179872738
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 196526
-  packageName: First Person + Third Person | Character Controllers
-  packageVersion: 2.0.1
-  assetPath: Assets/Starter Assets/Sample/FirstPersonController/PlaygroundSettings.lighting
-  uploadId: 998422

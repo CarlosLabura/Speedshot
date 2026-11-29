@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: c49ef192a57a5af42a728163b2468c8a
+guid: 865eed982b1a2c74494f8963806c5cc6
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -125,10 +125,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 196526
-  packageName: First Person + Third Person | Character Controllers
-  packageVersion: 2.0.1
-  assetPath: Assets/Starter Assets/Sample/FirstPersonController/Playground/ReflectionProbe-2.exr
-  uploadId: 998422

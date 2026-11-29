@@ -93,7 +93,7 @@ public class VictoryCondition : MonoBehaviour
     }
     private void PlayerWin()
     {
-        if (TimerTime < PlayerPrefs.GetFloat(GameData.CurrentLevel, 0f)){
+        if (TimerTime < PlayerPrefs.GetFloat(GameData.CurrentLevel, 0f) || PlayerPrefs.GetFloat(GameData.CurrentLevel, 0f) == 0){
             PlayerPrefs.SetFloat(GameData.CurrentLevel, TimerTime);
             PlayerPrefs.Save();
         }
