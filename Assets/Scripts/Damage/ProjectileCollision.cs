@@ -10,7 +10,7 @@ public class ProjectileCollision : MonoBehaviour
             return;
 
         SpawnParticles();
-        AudioManager.Instance.PlaySound(HitSound.Audio, HitSound.Volume);
+        AudioManager.Instance.PlaySound(HitSound);
 
         Debug.Log($"Projectile Hitted {collision.gameObject.name}");
         Destroy(gameObject);
@@ -21,7 +21,7 @@ public class ProjectileCollision : MonoBehaviour
             return;
 
         SpawnParticles();
-        AudioManager.Instance.PlaySound(HitSound.Audio, HitSound.Volume);
+        AudioManager.Instance.PlaySound(HitSound);
 
         Debug.Log($"Projectile Hitted {other.name}");
         Destroy(gameObject);

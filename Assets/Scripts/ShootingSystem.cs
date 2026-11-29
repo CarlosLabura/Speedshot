@@ -14,16 +14,14 @@ public class ShootingSystem : MonoBehaviour
     [Min(0.1f)] public float DestroyTime = 3f;
     [ShowIf(typeof(HealthSystem), "IsPlayer")] [Min(1f)] public float SuperShotShake = 3f;
 
-    [Header("Sounds Needed")]
-    public OneShotSound ShotSound;
-    [ShowIf(typeof(HealthSystem), "IsPlayer")] public OneShotSound SuperShotSound;
-
     [Header("Objects Needed")]
     public GameObject Projectile;
     [ShowIf(typeof(HealthSystem), "IsPlayer")] public GameObject Ray;
     public Transform SpawnPoint;
     [ShowIf(typeof(HealthSystem), "IsPlayer")] public Transform GunModel;
     [ShowIf(typeof(HealthSystem), "IsPlayer")] public Transform FastGunModel;
+    public OneShotSound ShotSound;
+    [ShowIf(typeof(HealthSystem), "IsPlayer")] public OneShotSound SuperShotSound;
 
     [Header("Script Data")]
     [ReadOnly] public float DelayTimer;
@@ -60,7 +58,7 @@ public class ShootingSystem : MonoBehaviour
             SuperShots--;
             GameObject ProjectileObject = Instantiate(Ray, SpawnPoint.position, SpawnPoint.rotation);
             Destroy(ProjectileObject, 2f);
-            AudioManager.Instance.PlaySound(SuperShotSound.Audio, SuperShotSound.Volume);
+            AudioManager.Instance.PlaySound(SuperShotSound);
             CinemachineImpulseSource.GenerateImpulse(SuperShotShake);
             Debug.Log($"{name} shot Ray from X: {transform.position.x} Y: {transform.position.y} Z: {transform.position.z}");
         } 

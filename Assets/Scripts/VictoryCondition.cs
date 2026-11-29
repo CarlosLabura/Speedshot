@@ -14,8 +14,6 @@ public class VictoryCondition : MonoBehaviour
     public TextMeshProUGUI GameOver;
     public GameObject Buttons;
     public GameObject Black;
-
-    [Header("Sounds Needed")]
     public OneShotSound ReadySound;
     public OneShotSound StartSound;
 

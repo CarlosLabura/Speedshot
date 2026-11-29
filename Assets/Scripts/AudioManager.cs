@@ -33,6 +33,10 @@ public class AudioManager : MonoBehaviour
     {
         AudioSource.PlayOneShot(Audio, Volume);
     }
+    public void PlaySound(OneShotSound Audio)
+    {
+        AudioSource.PlayOneShot(Audio.Audio, Audio.Volume);
+    }
     public void StartSong()
     {
         AudioSource.Play();

@@ -13,6 +13,7 @@ public class ItemsBehaviour : MonoBehaviour
 
     [Header("Objects Needed")]
     public GameObject Player;
+    public OneShotSound PowerUpSound;
 
     // Internal Variables
     public static Action OnPlayerTake;
