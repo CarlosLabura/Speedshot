@@ -23,7 +23,7 @@ public class AudioManager : MonoBehaviour
 
         AudioSource = GetComponent<AudioSource>();
     }
-    public void PlaySound(AudioClip Audio, float Volume)
+    public void PlaySound(AudioClip Audio, float Volume = 1)
     {
         AudioSource.PlayOneShot(Audio, Volume);
     }

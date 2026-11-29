@@ -14,6 +14,12 @@ public class ShootingSystem : MonoBehaviour
     [Min(0.1f)] public float DestroyTime = 3f;
     [ShowIf(typeof(HealthSystem), "IsPlayer")] [Min(1f)] public float SuperShotShake = 3f;
 
+    [Header("Sounds Needed")]
+    public AudioClip ShotSound;
+    [Min(0)] float ShotVolume = 5f;
+    [ShowIf(typeof(HealthSystem), "IsPlayer")] public AudioClip SuperShotSound;
+    [ShowIf(typeof(HealthSystem), "IsPlayer")] [Min(0)] float SuperShotVolume = 3f;
+
     [Header("Objects Needed")]
     public GameObject Projectile;
     [ShowIf(typeof(HealthSystem), "IsPlayer")] public GameObject Ray;
@@ -55,8 +61,8 @@ public class ShootingSystem : MonoBehaviour
         {
             SuperShots--;
             GameObject ProjectileObject = Instantiate(Ray, SpawnPoint.position, SpawnPoint.rotation);
-            //ProjectileObject.GetComponentInChildren<RayColor>().SetAlpha(1); //i am too lazy and feeling silly
             Destroy(ProjectileObject, 2f);
+            AudioManager.Instance.PlaySound(SuperShotSound, SuperShotVolume);
             CinemachineImpulseSource.GenerateImpulse(SuperShotShake);
             Debug.Log($"{name} shot Ray from X: {transform.position.x} Y: {transform.position.y} Z: {transform.position.z}");
         } 
@@ -65,8 +71,12 @@ public class ShootingSystem : MonoBehaviour
             GameObject ProjectileObject = Instantiate(Projectile, SpawnPoint.position, SpawnPoint.rotation);
             ProjectileObject.GetComponent<Rigidbody>().AddRelativeForce(new Vector3(0,0, ProjectileSpeed), ForceMode.Impulse);
 
-            if (!HealthSystem.IsPlayer)
+            float Volume = 1;
+            if (!HealthSystem.IsPlayer) {
                 ProjectileObject.GetComponent<Outline>().OutlineColor = Color.red;
+                Volume = 0.3f;
+            }
+            AudioManager.Instance.PlaySound(ShotSound, Volume*ShotVolume);
 
             Destroy(ProjectileObject, DestroyTime);
             Debug.Log($"{name} shot Projectile from X: {ProjectileObject.transform.position.x} Y: {ProjectileObject.transform.position.y} Z: {ProjectileObject.transform.position.z}");

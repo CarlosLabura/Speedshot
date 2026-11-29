@@ -128,6 +128,7 @@ MonoBehaviour:
   State: 0
   DetectionRange: 15
   LoseRange: 30
+  DieSound: {fileID: 8300000, guid: 5ad9997bb3b2d1042b43e3d9b3fa6a82, type: 3}
   Target: {fileID: 0}
   ModelAnimator: {fileID: 1679723921088798714}
 --- !u!114 &6033668733805081416
@@ -153,7 +154,6 @@ MonoBehaviour:
   DamageBar: {fileID: 1779670293703661085}
   EnemyHealthCanvas: {fileID: 3801261649282003447}
   DieParticles: {fileID: 7910451538800034321, guid: e86b187df7f0b3147999b6841b349fdf, type: 3}
-  DamageParticles: {fileID: 7606112000204971607, guid: 546224afac973474b89517f5463afa81, type: 3}
   Health: 0
   IsDead: 0
 --- !u!114 &8410794976863156781
@@ -174,6 +174,8 @@ MonoBehaviour:
   AnimationTime: 15
   DestroyTime: 10
   SuperShotShake: 3
+  ShotSound: {fileID: 8300000, guid: e99c877e3813429479c3c15867412335, type: 3}
+  SuperShotSound: {fileID: 0}
   Projectile: {fileID: 2318336674569544567, guid: 936dd5d0196aa4d4cacee99e20e52265, type: 3}
   Ray: {fileID: 0}
   SpawnPoint: {fileID: 1220382193021287169}

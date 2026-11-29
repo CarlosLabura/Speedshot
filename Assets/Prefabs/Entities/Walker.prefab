@@ -126,6 +126,7 @@ MonoBehaviour:
   State: 0
   DetectionRange: 10
   LoseRange: 15
+  DieSound: {fileID: 8300000, guid: 5ad9997bb3b2d1042b43e3d9b3fa6a82, type: 3}
   Target: {fileID: 0}
   ModelAnimator: {fileID: 4093439998667950783}
 --- !u!114 &6033668733805081416
@@ -151,7 +152,6 @@ MonoBehaviour:
   DamageBar: {fileID: 1779670293703661085}
   EnemyHealthCanvas: {fileID: 3801261649282003447}
   DieParticles: {fileID: 7910451538800034321, guid: e86b187df7f0b3147999b6841b349fdf, type: 3}
-  DamageParticles: {fileID: 7606112000204971607, guid: 546224afac973474b89517f5463afa81, type: 3}
   Health: 0
   IsDead: 0
 --- !u!1 &1218181316162512352

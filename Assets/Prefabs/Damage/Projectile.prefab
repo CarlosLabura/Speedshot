@@ -156,6 +156,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
   DamageParticles: {fileID: 7606112000204971607, guid: 546224afac973474b89517f5463afa81, type: 3}
+  HitSound: {fileID: 8300000, guid: b5fe46bcb388fa5449c8a677d5e05aac, type: 3}
 --- !u!114 &6445872002651740939
 MonoBehaviour:
   m_ObjectHideFlags: 0
