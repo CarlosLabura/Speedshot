@@ -15,6 +15,10 @@ public class VictoryCondition : MonoBehaviour
     public GameObject Buttons;
     public GameObject Black;
 
+    [Header("Sounds Needed")]
+    public OneShotSound ReadySound;
+    public OneShotSound StartSound;
+
     [Header("Script Data")]
     [ReadOnly] public int EnemiesLeft = 0;
     [ReadOnly] public float TimerTime = 0;

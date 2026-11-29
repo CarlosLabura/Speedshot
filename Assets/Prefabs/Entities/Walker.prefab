@@ -126,7 +126,9 @@ MonoBehaviour:
   State: 0
   DetectionRange: 10
   LoseRange: 15
-  DieSound: {fileID: 8300000, guid: 5ad9997bb3b2d1042b43e3d9b3fa6a82, type: 3}
+  DieSound:
+    Audio: {fileID: 8300000, guid: 5ad9997bb3b2d1042b43e3d9b3fa6a82, type: 3}
+    Volume: 2
   Target: {fileID: 0}
   ModelAnimator: {fileID: 4093439998667950783}
 --- !u!114 &6033668733805081416

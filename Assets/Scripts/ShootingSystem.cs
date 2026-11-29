@@ -15,10 +15,8 @@ public class ShootingSystem : MonoBehaviour
     [ShowIf(typeof(HealthSystem), "IsPlayer")] [Min(1f)] public float SuperShotShake = 3f;
 
     [Header("Sounds Needed")]
-    public AudioClip ShotSound;
-    [Min(0)] float ShotVolume = 5f;
-    [ShowIf(typeof(HealthSystem), "IsPlayer")] public AudioClip SuperShotSound;
-    [ShowIf(typeof(HealthSystem), "IsPlayer")] [Min(0)] float SuperShotVolume = 3f;
+    public OneShotSound ShotSound;
+    [ShowIf(typeof(HealthSystem), "IsPlayer")] public OneShotSound SuperShotSound;
 
     [Header("Objects Needed")]
     public GameObject Projectile;
@@ -62,7 +60,7 @@ public class ShootingSystem : MonoBehaviour
             SuperShots--;
             GameObject ProjectileObject = Instantiate(Ray, SpawnPoint.position, SpawnPoint.rotation);
             Destroy(ProjectileObject, 2f);
-            AudioManager.Instance.PlaySound(SuperShotSound, SuperShotVolume);
+            AudioManager.Instance.PlaySound(SuperShotSound.Audio, SuperShotSound.Volume);
             CinemachineImpulseSource.GenerateImpulse(SuperShotShake);
             Debug.Log($"{name} shot Ray from X: {transform.position.x} Y: {transform.position.y} Z: {transform.position.z}");
         } 
@@ -76,7 +74,7 @@ public class ShootingSystem : MonoBehaviour
                 ProjectileObject.GetComponent<Outline>().OutlineColor = Color.red;
                 Volume = 0.3f;
             }
-            AudioManager.Instance.PlaySound(ShotSound, Volume*ShotVolume);
+            AudioManager.Instance.PlaySound(ShotSound.Audio, Volume*ShotSound.Volume);
 
             Destroy(ProjectileObject, DestroyTime);
             Debug.Log($"{name} shot Projectile from X: {ProjectileObject.transform.position.x} Y: {ProjectileObject.transform.position.y} Z: {ProjectileObject.transform.position.z}");

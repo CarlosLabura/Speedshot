@@ -1,5 +1,11 @@
 using System;
 using UnityEngine;
+[Serializable]
+public struct OneShotSound
+{
+    public AudioClip Audio;
+    public float Volume;
+}
 [RequireComponent(typeof(AudioSource))]
 public class AudioManager : MonoBehaviour
 {

@@ -14,8 +14,8 @@ public class EnemyAI : MonoBehaviour
     [Min(0f)] public float LoseRange = 15f;
 
     [Header("Sounds Needed")]
-    public AudioClip DieSound;
-    [Min(0)] float DieVolume = 2;
+    public OneShotSound DieSound;
+
 
     [Header("Objects Needed")]
     public Transform Target;
@@ -89,7 +89,7 @@ public class EnemyAI : MonoBehaviour
         CancelInvoke(nameof(UpdateStateMachine));
         NavMeshAgent.ResetPath();
         State = EnemyState.Dead;
-        AudioManager.Instance.PlaySound(DieSound, DieVolume);
+        AudioManager.Instance.PlaySound(DieSound.Audio, DieSound.Volume);
         ModelAnimator.SetBool(DeadAnim, true);
         Debug.Log($"Playing {name} Death Animation");
     }

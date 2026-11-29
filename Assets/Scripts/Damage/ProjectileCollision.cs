@@ -3,14 +3,14 @@ using UnityEngine;
 public class ProjectileCollision : MonoBehaviour
 { 
     public GameObject DamageParticles;
-    public AudioClip HitSound;
+    public OneShotSound HitSound;
     private void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.CompareTag("Ray"))
             return;
 
         SpawnParticles();
-        AudioManager.Instance.PlaySound(HitSound);
+        AudioManager.Instance.PlaySound(HitSound.Audio, HitSound.Volume);
 
         Debug.Log($"Projectile Hitted {collision.gameObject.name}");
         Destroy(gameObject);
@@ -21,7 +21,7 @@ public class ProjectileCollision : MonoBehaviour
             return;
 
         SpawnParticles();
-        AudioManager.Instance.PlaySound(HitSound);
+        AudioManager.Instance.PlaySound(HitSound.Audio, HitSound.Volume);
 
         Debug.Log($"Projectile Hitted {other.name}");
         Destroy(gameObject);

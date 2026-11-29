@@ -354,8 +354,12 @@ MonoBehaviour:
   AnimationTime: 15
   DestroyTime: 10
   SuperShotShake: 3
-  ShotSound: {fileID: 8300000, guid: e99c877e3813429479c3c15867412335, type: 3}
-  SuperShotSound: {fileID: 0}
+  ShotSound:
+    Audio: {fileID: 8300000, guid: e99c877e3813429479c3c15867412335, type: 3}
+    Volume: 5
+  SuperShotSound:
+    Audio: {fileID: 0}
+    Volume: 0
   Projectile: {fileID: 2318336674569544567, guid: 936dd5d0196aa4d4cacee99e20e52265, type: 3}
   Ray: {fileID: 0}
   SpawnPoint: {fileID: 3220825949647974426}

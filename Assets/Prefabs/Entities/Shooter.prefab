@@ -128,7 +128,9 @@ MonoBehaviour:
   State: 0
   DetectionRange: 15
   LoseRange: 30
-  DieSound: {fileID: 8300000, guid: 5ad9997bb3b2d1042b43e3d9b3fa6a82, type: 3}
+  DieSound:
+    Audio: {fileID: 8300000, guid: 5ad9997bb3b2d1042b43e3d9b3fa6a82, type: 3}
+    Volume: 2
   Target: {fileID: 0}
   ModelAnimator: {fileID: 1679723921088798714}
 --- !u!114 &6033668733805081416
@@ -174,8 +176,12 @@ MonoBehaviour:
   AnimationTime: 15
   DestroyTime: 10
   SuperShotShake: 3
-  ShotSound: {fileID: 8300000, guid: e99c877e3813429479c3c15867412335, type: 3}
-  SuperShotSound: {fileID: 0}
+  ShotSound:
+    Audio: {fileID: 8300000, guid: e99c877e3813429479c3c15867412335, type: 3}
+    Volume: 5
+  SuperShotSound:
+    Audio: {fileID: 0}
+    Volume: 0
   Projectile: {fileID: 2318336674569544567, guid: 936dd5d0196aa4d4cacee99e20e52265, type: 3}
   Ray: {fileID: 0}
   SpawnPoint: {fileID: 1220382193021287169}
