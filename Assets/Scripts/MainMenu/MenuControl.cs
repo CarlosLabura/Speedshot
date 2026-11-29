@@ -15,6 +15,7 @@ public class MenuControl : MonoBehaviour
     public GameObject MenuPrefab;
     public Transform MenuContainer;
     public RawImage BlackScreen;
+    public OneShotSound SelectSound;
 
     // Internal Variables
     public static MenuControl Instance;
@@ -57,6 +58,7 @@ public class MenuControl : MonoBehaviour
 
         if (MainMenuItem.SelectedLevel != "") {
             BlackScreen.color = new Color(0,0,0,0);
+            AudioManager.Instance.PlaySound(SelectSound);
             Selected = MainMenuItem.SelectedLevel;
             Debug.Log($"Selected {Selected} in menu, Starting load");
         }

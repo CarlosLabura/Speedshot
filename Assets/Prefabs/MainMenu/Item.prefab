@@ -475,4 +475,7 @@ MonoBehaviour:
   BG: {fileID: 6316129348610430289}
   Preview: {fileID: 8396562328538040836}
   Record: {fileID: 2956347815391627937}
+  ChangeSound:
+    Audio: {fileID: 8300000, guid: 4999367fcad0268488d2ca7ce991e07f, type: 3}
+    Volume: 1
   Selected: 0

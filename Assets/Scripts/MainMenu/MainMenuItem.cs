@@ -12,11 +12,13 @@ public class MainMenuItem : MonoBehaviour
     public RawImage BG;
     public RawImage Preview;
     public TextMeshProUGUI Record;
+    public OneShotSound ChangeSound;
 
     // Internal Variables
     private float Alpha = 0.5f;
     private float Scale = 1;
     private Vector3 OriginalScale;
+    private bool PlayedSound = false;
     [HideInInspector] public bool Selected = false;
     public static string SelectedLevel = "";
     
@@ -41,10 +43,16 @@ public class MainMenuItem : MonoBehaviour
 
         if (IsMouseOver(BG))
         {
+            if (!PlayedSound)
+            {
+                AudioManager.Instance.PlaySound(ChangeSound);
+                PlayedSound = true;
+            }
             SelectedLevel = LevelName;
             Scale = 1.1f;
             Alpha = 1f;
         } else {
+            PlayedSound = false;
             if (SelectedLevel == LevelName)
                 SelectedLevel = "";
             Scale = 1f;
