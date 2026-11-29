@@ -295,17 +295,17 @@ MonoBehaviour:
   AnimationTime: 15
   DestroyTime: 3
   SuperShotShake: 3
+  Projectile: {fileID: 2318336674569544567, guid: 936dd5d0196aa4d4cacee99e20e52265, type: 3}
+  Ray: {fileID: 5545066695170580126, guid: 6d3dc6491e6f07d40aeeb4b256c2eb61, type: 3}
+  SpawnPoint: {fileID: 81414969509423026}
+  GunModel: {fileID: 4433645948409604447}
+  FastGunModel: {fileID: 8308842299589072400}
   ShotSound:
     Audio: {fileID: 8300000, guid: e99c877e3813429479c3c15867412335, type: 3}
     Volume: 5
   SuperShotSound:
     Audio: {fileID: 8300000, guid: ad896e04118eb3d4ab05ffd1a03e6112, type: 3}
     Volume: 2
-  Projectile: {fileID: 2318336674569544567, guid: 936dd5d0196aa4d4cacee99e20e52265, type: 3}
-  Ray: {fileID: 5545066695170580126, guid: 6d3dc6491e6f07d40aeeb4b256c2eb61, type: 3}
-  SpawnPoint: {fileID: 81414969509423026}
-  GunModel: {fileID: 4433645948409604447}
-  FastGunModel: {fileID: 8308842299589072400}
   DelayTimer: 0
 --- !u!114 &402853678643823194
 MonoBehaviour:
@@ -327,11 +327,11 @@ MonoBehaviour:
   Buttons: {fileID: 990318181849511512}
   Black: {fileID: 3517700148292416268}
   ReadySound:
-    Audio: {fileID: 0}
-    Volume: 0
+    Audio: {fileID: 8300000, guid: fc63d4db129e15041a8b90d805e313d3, type: 3}
+    Volume: 1
   StartSound:
-    Audio: {fileID: 0}
-    Volume: 0
+    Audio: {fileID: 8300000, guid: e722278b3765a8b4fb5c51134a3a0e3f, type: 3}
+    Volume: 1
   EnemiesLeft: 0
   TimerTime: 0
 --- !u!114 &3178210517095177115

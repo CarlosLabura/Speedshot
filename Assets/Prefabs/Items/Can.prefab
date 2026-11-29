@@ -104,6 +104,9 @@ MonoBehaviour:
   Duration: 3
   AnimationSpeed: 0.0015
   Player: {fileID: 1176169341140571984, guid: 0433f6c58ac316545b91f72d3908a173, type: 3}
+  PowerUpSound:
+    Audio: {fileID: 8300000, guid: bf8f0222d6a85f94dbca1ceaf4f0a930, type: 3}
+    Volume: 1
 --- !u!136 &3085946498100288897
 CapsuleCollider:
   m_ObjectHideFlags: 0

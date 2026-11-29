@@ -37,6 +37,7 @@ public class ItemsBehaviour : MonoBehaviour
     {
         ItemBehaviour(Type);
         OnPlayerTake?.Invoke();
+        AudioManager.Instance.PlaySound(PowerUpSound);
         Debug.Log($"Player colleted {Type} at X: {transform.position.x} Y: {transform.position.y} Z: {transform.position.z}");
         Destroy(gameObject);
     }

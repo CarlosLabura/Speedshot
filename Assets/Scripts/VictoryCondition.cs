@@ -67,10 +67,13 @@ public class VictoryCondition : MonoBehaviour
     {
         yield return WaitSecond;
         GameOver.SetText("3");
+        AudioManager.Instance.PlaySound(ReadySound);
         yield return WaitSecond;
         GameOver.SetText("2");
+        AudioManager.Instance.PlaySound(ReadySound);
         yield return WaitSecond;
         GameOver.SetText("1");
+        AudioManager.Instance.PlaySound(ReadySound);
         yield return WaitSecond;
         CountFinished();
     }
@@ -83,6 +86,8 @@ public class VictoryCondition : MonoBehaviour
         StarterAssetsInputs.JumpInput(true);
 
         AudioManager.Instance.StartSong();
+
+        AudioManager.Instance.PlaySound(StartSound);
 
         Debug.Log("Counting finished");
     }
